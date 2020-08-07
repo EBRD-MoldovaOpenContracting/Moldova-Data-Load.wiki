@@ -19,7 +19,7 @@ Annexes of the document contain OCDS data structures in the JavaScript Object No
 ------
 The [Moldova Contract Data Visualisation website](http://opencontracting.date.gov.md/) was developed by the Government of Moldova&#39;s Public Procurement Agency under the Ministry of Finance in partnership with the eGovernment Center and with support from the Open Contracting team of the World Bank launched in September 2017.
 
-[MTender] (https://mtender.gov.md/en/), an electronic public procurement system supported by the Bank and the European Union was launched in late 2018 to increase transparency, accessibility of procurement opportunities, effectiveness as well as the efficiency of public procurement and levels of competition in public tenders of the Republic of Moldova.
+[MTender](https://mtender.gov.md/en/), an electronic public procurement system supported by the Bank and the European Union was launched in late 2018 to increase transparency, accessibility of procurement opportunities, effectiveness as well as the efficiency of public procurement and levels of competition in public tenders of the Republic of Moldova.
 
 Meapps is another public procurement system prototype, which was developed and had to be more flexible and easily adjustable for public procurement processes in the Republic of Moldova. This prototype of the public procurement system was also intended to be a natural supplement to the MTender system so that they could function in parallel complementing each other.
 
