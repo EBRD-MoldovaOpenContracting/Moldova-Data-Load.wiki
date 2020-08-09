@@ -26,3 +26,7 @@ Meapps is another public procurement system prototype, which was developed and h
 The updating and redevelopment of the Moldova OCDS Contract Data Visualisation website should be undertaken as a result of the development of new sources of data in order. The upgraded website has to collect public contracting data from the new electronic public procurement system MTender which brings together procurement data from two dedicated central databases, MTender (CDB-1) and Meapps (CDB-2), as well as the historical data from the old Sistemului informational automatizat &quot;Registrul de Stat al Achizitiilor Publice&quot; (SIA RSAP) and has to be based on the consolidated procurement data.
 
 During the redevelopment process, the data quality analysis has to be conducted to ensure the quality and consistency, reliability and compatibility of data obtained from the different data sources (which means that the multi-platform phenomena is confronted). Data quality evaluation will be helpful in the decision-making on how to improve Extract, Transform and Load (ETL) processes and present public procurement information on the Moldova Contract Data Visualisation website. Moreover, it may help to understand the most efficient ways to create and then operate with public procurement data in a multi-platform environment.
+
+### Additional information
+------
+[Summary case study](https://github.com/EBRD-MoldovaOpenContracting/Moldova-Data-Load/blob/master/SUMMARY_CASE_STUDY_Moldova_Redeveloped%20OCDS-based%20visualisation%20tool%20and%20OCDS%20data%20feed.pptx)
