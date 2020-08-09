@@ -30,4 +30,5 @@ During the redevelopment process, the data quality analysis has to be conducted 
 ### Additional information
 ------
 [GitHub repository](https://github.com/EBRD-MoldovaOpenContracting/Moldova-Data-Load)
+
 [Summary case study](https://github.com/EBRD-MoldovaOpenContracting/Moldova-Data-Load/blob/master/SUMMARY_CASE_STUDY_Moldova_Redeveloped%20OCDS-based%20visualisation%20tool%20and%20OCDS%20data%20feed.pptx)
