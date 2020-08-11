@@ -26,7 +26,7 @@ Collections have been created to handle data from all data sources for easy expo
 
 **4. Adding dynamic variables to take the last year in the database**
 
-This allows the system to take the date of the last tender ID, set the year of the procedure as the last one we have in the system and dynamically update it on the website.
+This allows the system to take the date of the last tender ID, set the year of the procedure as the last one we have in the system and dynamically update it on the [website](https://opencontracting.eprocurement.systems).
 
 **5. Redevelopment of the visual part of the [website](https://opencontracting.eprocurement.systems).**
 
