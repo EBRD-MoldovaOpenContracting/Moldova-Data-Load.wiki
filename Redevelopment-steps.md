@@ -1,4 +1,4 @@
-Several steps were performed in order to redevelop the existing old version of the [Moldova OCDS Contract Data Visualisation tool](https://opencontracting.eprocurement.systems). The list below summarises all the steps mentioned above. 
+Several steps were performed in order to redevelop the existing old version of **the Moldova OCDS Contract Data Visualisation tool**. The list below summarises all the steps mentioned above. 
 
 **1. Development of the Import-Module to grep  data from the [MTender](https://public.mtender.gov.md/tenders) and [Meapps](https://public.api.mepps.openprocurement.net/api/0/tenders) APIs**
 
