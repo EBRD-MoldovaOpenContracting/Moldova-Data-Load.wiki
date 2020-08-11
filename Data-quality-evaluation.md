@@ -32,3 +32,7 @@ The data quality issues were reviewed and the reasons for their occurrence, as w
 # Data quality issues
 
 To discover which information about tenderers and CAs is reliable, the analytical team compared this data with the information contained in official registers and catalogues. The impacts of data quality and evaluation of poor data quality which may negatively affect the procurement KPIs calculation and the behaviour of the analytical system were identified. A list of the data quality issues identified, and the reasons for their occurrence, as well as their impact on the correct calculation of the procurement KPIs, are presented in the table below.
+
+| Data quality issue | Possible reasons | Impact on the KPIs calculation and audit |
+| :---                             |:---                | :---                   |
+|Invalid or missing identifier for a tenderer |<ul><li>Wrong input (partially or completely)</li><li>Use of abbreviations and/or transliteration</li><li>Foreign tenderer declared as a local one</li></ul>|
