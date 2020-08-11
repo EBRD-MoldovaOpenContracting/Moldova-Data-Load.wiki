@@ -1,12 +1,12 @@
-Several steps were performed in order to redevelop the existing old version of the Moldova OCDS Contract Data Visualisation tool. The list below summarises all the steps mentioned above. 
+Several steps were performed in order to redevelop the existing old version of the [Moldova OCDS Contract Data Visualisation tool](https://opencontracting.eprocurement.systems). The list below summarises all the steps mentioned above. 
 
 **1. Development of the Import-Module to grep  data from the [MTender](https://public.mtender.gov.md/tenders) and [Meapps](https://public.api.mepps.openprocurement.net/api/0/tenders) APIs**
 
-Because of the lack of documentation, we had to pull all the data from the MTender API and match it with the data displayed by the web tool. Matching the data for each visualisation of the web application had to be done very carefully because when the data in the collections is not the same as required each Key Performance Indicators (KPI) calculation will be incorrect. Therefore, we had to go one by one through each measure to compare the data from the old source with the data from the new source to make sure that the values are the same. This part of the Import-Module development process took the most time.
+Because of the lack of documentation, we had to pull all the data from the [MTender](https://public.mtender.gov.md/tenders) API and match it with the data displayed by the web tool. Matching the data for each visualisation of the web application had to be done very carefully because when the data in the collections is not the same as required each Key Performance Indicators (KPI) calculation will be incorrect. Therefore, we had to go one by one through each measure to compare the data from the old source with the data from the new source to make sure that the values are the same. This part of the Import-Module development process took the most time.
 
-Another case that was discovered by the team during the development process was that the MTender API doesn&#39;t have a contracting module, so all the data for contracts have to be grabbed from the awarding module. In terms of different timelines, the data on the awarding process should be extracted from different building blocks.
+Another case that was discovered by the team during the development process was that the [MTender](https://public.mtender.gov.md/tenders) API doesn&#39;t have a contracting module, so all the data for contracts have to be grabbed from the awarding module. In terms of different timelines, the data on the awarding process should be extracted from different building blocks.
 
-After that, the team developed a script to import data from the Meapps API based on the conclusions made during the development of scripts for importing data from the MTender API.
+After that, the team developed a script to import data from the [Meapps](https://public.api.mepps.openprocurement.net/api/0/tenders) API based on the conclusions made during the development of scripts for importing data from the [MTender](https://public.mtender.gov.md/tenders) API.
 
 As a result, import tools which allow data to be downloaded for all tenders from both APIs and put them in the appropriate collections in the database to be displayed on the website have been developed.
 
