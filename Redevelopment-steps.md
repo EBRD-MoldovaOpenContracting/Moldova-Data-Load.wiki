@@ -30,17 +30,17 @@ This allows the system to take the date of the last tender ID, set the year of t
 
 **5. Redevelopment of the visual part of the [website](https://opencontracting.eprocurement.systems).**
 
-We explored the feasibility of depicting all of the available information on the [website](https://opencontracting.eprocurement.systems). As a result, we added a new visual layout to display the distribution of data from different data sources (Figure 1), updated filters on the pages and the last date in the date filter was made dynamic based on the data in the database. Also, a new layout was added on the main page to display the amount of downloaded data from each data source.
+We explored the feasibility of depicting all of the available information on the [website](https://opencontracting.eprocurement.systems). As a result, we added a new visual layout to display the distribution of data from different data sources (Figure 2), updated filters on the pages and the last date in the date filter was made dynamic based on the data in the database. Also, a new layout was added on the main page to display the amount of downloaded data from each data source.
 
-As a result, a prototype of a multi-platform system web portal of the Moldova OCDS Contract Data Visualisation tool has been created (Annex 4) and deployed to the new server, all the data required is stored in the version of the [OCDS](https://standard.open-contracting.org/latest/en/) format of the [website](https://opencontracting.eprocurement.systems) (Annex 1). The structure of the new version of the tool is described in Figure 2, and the code of the tool prototype is available in the repository on the [GitHub platform](https://github.com/DataPathAnalytics/Moldova-Portal).
+As a result, a prototype of a multi-platform system web portal of the Moldova OCDS Contract Data Visualisation tool has been created (Annex 4) and deployed to the new server, all the data required is stored in the version of the [OCDS](https://standard.open-contracting.org/latest/en/) format of the [website](https://opencontracting.eprocurement.systems) (Annex 1). The structure of the new version of the tool is described in Figure 3, and the code of the tool prototype is available in the repository on the [GitHub platform](https://github.com/DataPathAnalytics/Moldova-Portal).
 
-_ **Figure 2 New visual layout with data distribution by different data sources** _
+_Figure 2 New visual layout with data distribution by different data sources_
 
-![](RackMultipart20200807-4-rqom3o_html_58a8cc5ce15d62fe.png)
+![](https://github.com/EBRD-MoldovaOpenContracting/Moldova-Data-Load/blob/master/Figures/Figure%202%20New%20visual%20layout%20with%20data%20distribution%20by%20different%20data%20sources.png)
 
 This visualisation presents on the timeline the number of tenders published (green) and contracts issued (blue) which are distributed over the systems in which they are stored (dark green and blue – MTender, green and blue - Meapps, light green and blue – SIA RSAP).
 
-![](RackMultipart20200807-4-rqom3o_html_4fc8fef39e88f983.gif)_ **Figure 3 New structure of the Moldova OCDS Contract Data Visualisation tool** _
+_Figure 3 New structure of the Moldova OCDS Contract Data Visualisation tool_
 
-![](RackMultipart20200807-4-rqom3o_html_616ff03be4f14055.png)
+![](https://github.com/EBRD-MoldovaOpenContracting/Moldova-Data-Load/blob/master/Figures/Figure%203%20New%20structure%20of%20the%20Moldova%20OCDS%20Contract%20Data%20Visualisation%20tool.png)
 
