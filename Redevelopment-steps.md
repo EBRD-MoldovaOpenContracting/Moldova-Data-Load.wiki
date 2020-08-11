@@ -1,1 +1,48 @@
-l
+Several steps were performed in order to redevelop the existing old version of the Moldova OCDS Contract Data Visualisation tool. The list below summarises all the steps mentioned above. 
+
+**1. Development of the Import-Module to grep  data from the [MTender](https://public.mtender.gov.md/tenders) and [Meapps](https://public.api.mepps.openprocurement.net/api/0/tenders) APIs**
+
+Because of the lack of documentation, we had to pull all the data from the MTender API and match it with the data displayed by the web tool. Matching the data for each visualisation of the web application had to be done very carefully because when the data in the collections is not the same as required each Key Performance Indicators (KPI) calculation will be incorrect. Therefore, we had to go one by one through each measure to compare the data from the old source with the data from the new source to make sure that the values are the same. This part of the Import-Module development process took the most time.
+
+Another case that was discovered by the team during the development process was that the MTender API doesn&#39;t have a contracting module, so all the data for contracts have to be grabbed from the awarding module. In terms of different timelines, the data on the awarding process should be extracted from different building blocks.
+
+After that, the team developed a script to import data from the Meapps API based on the conclusions made during the development of scripts for importing data from the MTender API.
+
+As a result, import tools which allow data to be downloaded for all tenders from both APIs and put them in the appropriate collections in the database to be displayed on the website have been developed.
+
+**2. Development of the fetched data grouping module to remove duplicate data**
+
+The application cleared duplicate names, however, there were a lot of different names for the same contractor. Therefore, we have developed an additional check that clears SIARSAP identifier (ID) and stores it in the same format for all data sources. Then they can be grouped by code, that will also reduce duplicates. We tried to match the SIARSAP ID as follows:
+
+- Remove all prefixes from SIARSAP IDs from any system and leave only numerical values;
+- Make numerical values of the same length;
+- According to the returned data,the names of the purchasing agencies are compared to the exact match.
+
+**3. Creation of the adjusted DB (MongoDB), with collections from different sources**
+
+Collections have been created to handle data from all data sources for easy export and integration into the web portal. Thus, the data sources are independent of each other.
+
+There are several collections in the MongoDB: announcements\_collection, ocds\_release, tenders\_collection, tender\_items. Each visualisation on the website uses its own collection to get the data, so each collection should be adjusted to obtain new data from new sources. Integration is implemented in the import scripts that grep data from the API and store them according to the fields in the collection.
+
+Database structure for the OCDS releases collection is available at the following link: [https://docs.google.com/document/d/17PQQ0dry0fZzhpLsDIL6aZrPcO0Fzi9WN\_6V00MlUi0/edit?usp=sharing](https://docs.google.com/document/d/17PQQ0dry0fZzhpLsDIL6aZrPcO0Fzi9WN_6V00MlUi0/edit?usp=sharing)
+
+**4. Adding dynamic variables to take the last year in the database**
+
+This allows the system to take the date of the last tender ID, set the year of the procedure as the last one we have in the system and dynamically update it on the website.
+
+**5. Redevelopment of the visual part of the [website](https://opencontracting.eprocurement.systems).**
+
+We explored the feasibility of depicting all of the available information on the website. As a result, we added a new visual layout to display the distribution of data from different data sources (Figure 2), updated filters on the pages and the last date in the date filter was made dynamic based on the data in the database. Also, a new layout was added on the main page to display the amount of downloaded data from each data source.
+
+As a result, a prototype of a multi-platform system web portal of the Moldova OCDS Contract Data Visualisation tool has been created (Annex 4) and deployed to the new server, all the data required is stored in the version of the OCDS format of the website (Annex 1). The structure of the new version of the tool is described in Figure 3, and the code of the tool prototype is available in the repository on the GitHub platform at the following link: [https://github.com/DataPathAnalytics/Moldova-Portal](https://github.com/DataPathAnalytics/Moldova-Portal).
+
+_ **Figure 2 New visual layout with data distribution by different data sources** _
+
+![](RackMultipart20200807-4-rqom3o_html_58a8cc5ce15d62fe.png)
+
+This visualisation presents on the timeline the number of tenders published (green) and contracts issued (blue) which are distributed over the systems in which they are stored (dark green and blue – MTender, green and blue - Meapps, light green and blue – SIA RSAP).
+
+![](RackMultipart20200807-4-rqom3o_html_4fc8fef39e88f983.gif)_ **Figure 3 New structure of the Moldova OCDS Contract Data Visualisation tool** _
+
+![](RackMultipart20200807-4-rqom3o_html_616ff03be4f14055.png)
+
