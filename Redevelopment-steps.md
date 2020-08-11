@@ -38,7 +38,7 @@ _Figure 2 New visual layout with data distribution by different data sources_
 
 ![](https://github.com/EBRD-MoldovaOpenContracting/Moldova-Data-Load/blob/master/Figures/Figure%202%20New%20visual%20layout%20with%20data%20distribution%20by%20different%20data%20sources.png)
 
-This visualisation presents on the timeline the number of tenders published (green) and contracts issued (blue) which are distributed over the systems in which they are stored (dark green and blue – MTender, green and blue - Meapps, light green and blue – SIA RSAP).
+This visualisation presents on the timeline the number of tenders published (green) and contracts issued (blue) which are distributed over the systems in which they are stored (dark green and blue – [MTender](https://public.mtender.gov.md/tenders), green and blue - [Meapps](https://public.api.mepps.openprocurement.net/api/0/tenders), light green and blue – SIA RSAP).
 
 _Figure 3 New structure of the Moldova OCDS Contract Data Visualisation tool_
 
