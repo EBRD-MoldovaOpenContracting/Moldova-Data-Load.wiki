@@ -22,9 +22,7 @@ The application cleared duplicate names, however, there were a lot of different 
 
 Collections have been created to handle data from all data sources for easy export and integration into the web portal. Thus, the data sources are independent of each other.
 
-There are several collections in the MongoDB: announcements\_collection, ocds\_release, tenders\_collection, tender\_items. Each visualisation on the website uses its own collection to get the data, so each collection should be adjusted to obtain new data from new sources. Integration is implemented in the import scripts that grep data from the API and store them according to the fields in the collection.
-
-Database structure for the OCDS releases collection is available at the following link: [https://docs.google.com/document/d/17PQQ0dry0fZzhpLsDIL6aZrPcO0Fzi9WN\_6V00MlUi0/edit?usp=sharing](https://docs.google.com/document/d/17PQQ0dry0fZzhpLsDIL6aZrPcO0Fzi9WN_6V00MlUi0/edit?usp=sharing)
+[The MongoDB structure](https://docs.google.com/document/d/17PQQ0dry0fZzhpLsDIL6aZrPcO0Fzi9WN_6V00MlUi0/edit?usp=sharing) assumes several collections: announcements\_collection, ocds\_release, tenders\_collection, tender\_items. Each visualisation on the website uses its own collection to get the data, so each collection should be adjusted to obtain new data from new sources. Integration is implemented in the import scripts that grep data from the API and store them according to the fields in the collection.
 
 **4. Adding dynamic variables to take the last year in the database**
 
