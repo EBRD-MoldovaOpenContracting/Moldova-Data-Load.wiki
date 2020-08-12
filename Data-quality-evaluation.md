@@ -35,4 +35,8 @@ To discover which information about tenderers and CAs is reliable, the analytica
 
 | Data quality issue | Possible reasons | Impact on the KPIs calculation and audit |
 | :---                             |:---                | :---                   |
-|Invalid or missing identifier for a tenderer |<ul><li>Wrong input (partially or completely)</li><li>Use of abbreviations and/or transliteration</li><li>Foreign tenderer declared as a local one</li></ul>|
+|Invalid or missing identifier for a tenderer |<ul><li>Wrong input (partially or completely)</li><li>Use of abbreviations and/or transliteration</li><li>Foreign tenderer declared as a local one</li></ul>|<ul><li>Incorrect calculation of the number of tenderers and other KPIs related to this measure (e.g., avg. number of tenderers per lot, the share of non-resident bidders)</li><li>Increasing difficulty of identifying parties’ behaviour patterns</li></ul>|
+|Invalid or missing legal name for a tenderer|<ul><li>Wrong input (partially or completely)</li><li>Use of abbreviations and/or transliteration</li><li>Brand name is specified instead of the legal name</li><li>State organisation or individual entrepreneur (not in the registry)</li><li>Foreign tenderer declared as a local one</li></ul>|<ul><li>Duplicate tenderers</li><li>Increasing difficulty of identifying parties’ behaviour patterns</li><li>Incorrect analysis by countries and regions</li></ul>|
+|Invalid or missing country for registration of a tenderer|<ul><li>Wrong input (partially or fully)</li><li>Foreign tenderer declared as a local one</li><li>Use of abbreviations and/or transliteration</li></ul>|<ul><li>Incorrect analysis by countries and regions</li><li>Complexity of determining the correctness of the identifier of a tenderer</li></ul>|
+
+Unfortunately, the register of CAs isn’t publicly available, therefore the data quality issues among the CAs data cannot be determined.
