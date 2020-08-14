@@ -46,7 +46,7 @@ _Figure 8 Contract explorer panel_
 
 ![](https://github.com/EBRD-MoldovaOpenContracting/Moldova-Data-Load/blob/master/Figures/Redeveloped%20prototype%20of%20the%20Moldova%20OCDS%20Contract%20Data%20Visualisation%20tool/Figure%208%20Contract%20explorer%20panel.png)
 
-8) The contract details page contains extended information about this contract. Data published in the OCDS format also can be found here (Figure 9).
+8) The contract details page contains extended information about this contract. Data published in the [OCDS](https://standard.open-contracting.org/latest/en/) format also can be found here (Figure 9).
 
 _Figure 9 Page with the detailed information on a contract_
 
