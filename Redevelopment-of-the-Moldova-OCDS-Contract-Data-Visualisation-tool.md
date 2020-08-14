@@ -1,1 +1,1 @@
-jj
+This section contains information about the process of the Redevelopment of the Moldova OCDS Contract Data Visualisation tool, including the description of the initial stage development issues, redevelopment steps and data quality evaluation.
