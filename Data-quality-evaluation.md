@@ -2,8 +2,8 @@
 
 For this assignment, there were two data sources of data which were used:
 
-- MTender (CDB-1);
-- Meapps (CDB-2).
+- [MTender](https://public.mtender.gov.md/tenders) (CDB-1);
+- [Meapps](https://public.api.mepps.openprocurement.net/api/0/tenders) (CDB-2).
 
 MTender and Meapps databases are built with a different approach to the presentation of procurement data, but both cover the entire cycle of contracting processes. Access to the data from the CDBs mentioned above was established by the technical team who used specific queries to each database.
 
@@ -27,7 +27,7 @@ Only unique tenderers were selected from all of the bids collected. Unfortunatel
 
 - **Data quality analysis**
 
-The data quality issues were reviewed and the reasons for their occurrence, as well as their impact on the correct calculation of procurement KPIs was carefully examined. To simplify the analysis of data quality and provide a better visual interpretation of its results, a dedicated BI application was created (Annex 1).
+The data quality issues were reviewed and the reasons for their occurrence, as well as their impact on the correct calculation of procurement KPIs was carefully examined. To simplify the analysis of data quality and provide a better visual interpretation of its results, the dedicated [BI application](https://github.com/EBRD-MoldovaOpenContracting/Moldova-Data-Load/wiki/Dedicated-BI-tool-for-data-quality-assessment) was created.
 
 # Data quality issues
 
