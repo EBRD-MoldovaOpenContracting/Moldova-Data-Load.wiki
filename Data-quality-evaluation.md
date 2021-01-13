@@ -2,14 +2,14 @@
 
 For this assignment, there were two MTender system data sources which were used:
 
-- [DB-1](https://public.mtender.gov.md/tenders);
-- [DB-2](https://public.api.mepps.openprocurement.net/api/0/tenders).
+- [DB-1](https://public.api.mepps.openprocurement.net/api/0/tenders);
+- [DB-2](https://public.mtender.gov.md/tenders).
 
 DB-1 and DB-2 databases are built with a different approach to the presentation of procurement data, but both cover the entire cycle of contracting processes. Access to the data from the DBs mentioned above was established by the technical team who used specific queries to each database.
 
-A systems evolution timeline is presented in Figure 4. Each bar depicts the appearance of different public procurement procedures data in each of the systems in the Moldova Republic over time.
+A data sources evolution timeline is presented in Figure 4. Each bar depicts the appearance of different public procurement procedures data in each of the data sources in the Moldova Republic over time.
 
-_Figure 4 The systems evolution timeline_
+_Figure 4 The data sources evolution timeline_
 
 ![](https://github.com/EBRD-MoldovaOpenContracting/Moldova-Data-Load/blob/master/Figures/Figure%204%20The%20systems%20evolution%20timeline.png)
 
@@ -19,7 +19,7 @@ In order to carry out the data quality evaluation, the following actions were un
 
 - **Data preparation**
 
-The scope of procurement data to analyse was determined by the analysts (a decision to analyse data about Contracting Authorities (CA) and tenderers in the procedures with an active award was made) and the technical team wrote specific queries to collect data from DB-1 and DB-2. A total of 33,565 tenders (2,290 from [DB-1](https://public.mtender.gov.md/tenders) and 31,275 from [DB-2](https://public.api.mepps.openprocurement.net/api/0/tenders)), 59,848 lots and 104,082 bids were collected.
+The scope of procurement data to analyse was determined by the analysts (a decision to analyse data about Contracting Authorities (CA) and tenderers in the procedures with an active award was made) and the technical team wrote specific queries to collect data from DB-1 and DB-2. A total of 33,565 tenders (2,290 from [DB-1](https://public.api.mepps.openprocurement.net/api/0/tenders) and 31,275 from [DB-2](https://public.mtender.gov.md/tenders)), 59,848 lots and 104,082 bids were collected.
 
 - **Data processing and cleansing**
 
