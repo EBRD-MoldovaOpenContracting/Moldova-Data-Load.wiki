@@ -1,7 +1,7 @@
 A **dedicated BI tool for the data quality assessment** was created under the redevelopment of the Moldova Contract Data Visualisation website and testing the ability of procurement data consolidation in a multi-platform environment. The dedicated BI tool corresponds to the purpose of the tenderers&#39; data quality issues investigation and finding ways to eliminate these issues. Each page (dashboard) of the allocated BI tool aims to cover some specific aspects of the available key information about tenderers and to display it in different visual interpretations providing analytical value. Only tenders with an active award were analysed. KPIs, charts, tables search filters and drop-down lists are used on the dashboards. Description of the dashboards developed as well as the pictures of them are presented below:
 
 1) Home page with general data (Figure 1). \
-This dashboard contains some important general KPIs which reflect the tenderers&#39; data available in the systems and included in the analysis.
+This dashboard contains some important general KPIs which reflect the tenderers&#39; data available in the system and included in the analysis.
 
 _Figure 1 Home page with general data_
 
@@ -36,7 +36,7 @@ _Figure 5 Procedures of mapped tenderers_
 ![](https://github.com/EBRD-MoldovaOpenContracting/Moldova-Data-Load/blob/master/Figures/Dedicated%20BI%20tool%20for%20data%20quality%20assessment/Figure%205%20Procedures%20of%20mapped%20tenderers.png)
 
 6) Procedures of non-mapped tenderers (Figure 6). \
-This dashboard displays a table which contains information about the procurement procedures (source CDB, procurement method, lots ids, tenderers&#39; data, etc.) where participated tenderers cannot be mapped to the registry.
+This dashboard displays a table which contains information about the procurement procedures (source DB, procurement method, lots ids, tenderers&#39; data, etc.) where participated tenderers cannot be mapped to the registry.
 
 _Figure 6 Procedures of not mapped tenderers_
 
@@ -50,14 +50,14 @@ _Figure 7 Mapping results_
 ![](https://github.com/EBRD-MoldovaOpenContracting/Moldova-Data-Load/blob/master/Figures/Dedicated%20BI%20tool%20for%20data%20quality%20assessment/Figure%207%20Mapping%20results.png)
 
 8) Non-mapped tenderers distribution (Figure 8). \
-This dashboard provides information about the most common issues during the tenderers mapping to the registry and about the concentration of procedures with non-mapped tenderers in different procedures types and CDBs.
+This dashboard provides information about the most common issues during the tenderers mapping to the registry and about the concentration of procedures with non-mapped tenderers in different procedures types and DBs.
 
 _Figure 8 Non-mapped tenderers distribution_
 
 ![](https://github.com/EBRD-MoldovaOpenContracting/Moldova-Data-Load/blob/master/Figures/Dedicated%20BI%20tool%20for%20data%20quality%20assessment/Figure%208%20Non-mapped%20tenderers%20distribution.png)
 
 9) Tenderers with mistakenly specified legal name distribution (Figure 9). \
-This dashboard allows us to understand better the allocation of procedures with mistakenly specified legal names of tenderers among different CDBs and procurement method types.
+This dashboard allows us to understand better the allocation of procedures with mistakenly specified legal names of tenderers among different DBs and procurement method types.
 
 _Figure 9 Tenderers with mistakenly specified legal name distribution_
 
